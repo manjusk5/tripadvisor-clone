@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tripadvisorclone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--navbar-->
+    <div class="navbar">
+        <div class="navbar__s1">
+            <h2 class="navbar__s1__title"><img src="./img/logo.svg">Tripadvisor</h2>
+        </div>
+        <div class="navbar__s2">
+            <p>Discover</p>
+            <p>Review</p>
+            <p>More</p>
+        </div>
+        <div class="navbar__s3">
+            <button class="search">INR</button>
+            <i class="fa-regular fa-circle-user" style="color: rgb(52, 54, 57);"></i>
+        </div>
+    </div>
+    <div class="search-section">
+        <h1>Where to?</h1>
+        <ul class="search-tab">
+            <li class="search"><i class="fa-regular fa-house" style="color: rgb(37, 84, 47);"></i>Search All</li>
+            <li><i class="fa-duotone fa-solid fa-bed"
+                    style="--fa-primary-color: rgb(37, 84, 47); --fa-secondary-color: rgb(37, 84, 47);"></i>Hotels</li>
+            <li><i class="fa-regular fa-camera" style="color: rgb(37, 84, 47);"></i>Things to do</li>
+            <li><i class="fa-duotone fa-solid fa-fork-knife"
+                    style="--fa-primary-color: rgb(37, 84, 47); --fa-secondary-color: rgb(37, 84, 47);"></i>Restaurants
+            </li>
+        </ul>
+    </div>
+    <!--search input-->
+    <div class="search-container">
+        <i class="fa-solid fa-magnifying-glass" style="color: rgb(37, 84, 47);"></i>
+        <input type="text" placeholder="Plant to go, things to do, hotels...">
+        <button type="submit">search</button>
+    </div>
+    <!--recommended-->
+    <div class="recommended">
+        <h1 class="recommended__title">Find things to do by interest</h1>
+        <p>Whatever you're into, we've got it</p>
+        <div class="recommended__container">
+            <div class="image">
+                <img src="./img/food.jpg">
+                <div class="image__name">
+                    <h2>Food</h2>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/outdoors.jpg">
+                <div class="image__name">
+                    <h2>Outdoors</h2>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/culture.jpg">
+                <div class="image__name">
+                    <h2>Culture</h2>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/water.jpg">
+                <div class="image__name">
+                    <h2>water</h2>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="topics">
+        <h1 class="topics__title">Explore experiences near Chennai(madras)</h1>
+        <p class="topics__subtitle">Can't miss picks near you</p>
+        <div class="topics__container">
+            <div class="course-card">
+                <img src="./img/marina.jpg">
+                <h3>Marina Beach</h3>
+                <p>3.8🟢🟢🟢🟢 4,021</p>
+                <p>beaches</p>
+            </div>
+            <div class="course-card">
+                <img src="./img/snow.jpg">
+                <h3>Snow kingdom</h3>
+                <p>4.8🟢🟢🟢🟢 818</p>
+                <p>Amusement & theme parks</p>
+            </div>
+            <div class="course-card">
+                <img src="./img/leela.jpg">
+                <h3>leela palace</h3>
+                <p>3.5🟢🟢🟢🟢 921</p>
+                <p>The chennai leela palace</p>
+            </div>
+            <div class="course-card">
+                <img src="./img/image.png">
+                <h3>Mahabalipuram</h3>
+                <p>4.8🟢🟢🟢🟢 4,021</p>
+                <p>Mahabalipuram tour by tourism ministry approved company</p>
+            </div>
+        </div>
+    </div>
+    <div class="popular">
+
+        <h2 class="popular__title"> Explore the Iconic places you need to see (world) </h2>
+        <div class="popular__container">
+            <div class="image">
+                <img src="./img/newyork.jpg">
+
+                <div class="image_name">
+                    <h3>New york city, NY</h3>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/italy.jpg">
+
+                <div class="image_name">
+                    <h3>Florence, Italy</h3>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/paris.jpg">
+
+                <div class="image_name">
+                    <h3>Paris, France</h3>
+                </div>
+            </div>
+            <div class="image">
+                <img src="./img/oohau.jpg">
+
+                <div class="image_name">
+                    <h3>Oahu, HI</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="ad">
+        <div class="ad__container">
+            <img src="./img/ad.jpg">
+            <div class="ad__logo"><img src="./img/logo.svg">Sponsored by Wanderlab</div>
+            <h2>Watch The Wanderer</h2>
+            <p>Tripadvisor’s award-winning travel series, now streaming on Amazon Prime Video</p>
+            <div class="ad__button">
+                <button class="search">Learn more</button>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer__one">
+            <div class="footer__one__s1">
+                <h3>About Tripadvisor</h3>
+                <p>about us</p>
+                <p>press</p>
+                <p>resources and policies</p>
+                <p>careers</p>
+                <p>trust& safety</p>
+                <p> contact us</p>
+            </div>
+            <div class="footer__one__s2">
+                <h3>Explore</h3>
+                <p>write a review</p>
+                <p>add a place</p>
+                <p>join</p>
+                <p>travellers' choice</p>
+                <p>help centre</p>
+                <p>travel stories</p>
+            </div>
+            <div class="footer__one__s3">
+                <h3>Do business with us</h3>
+                <p>owners & DMO/CVB</p>
+                <p>business advantage</p>
+                <p>sponsored placements</p>
+                <p>advertise with us</p>
+                <p>access our content API</p>
+            </div>
+            <div class="footer__one__s4">
+                <h3>Get the App</h3>
+                <p>iphone app</p>
+                <p>Android app</p>
+            </div>
+            <div class="footer__one__s5">
+                <h3>Tripadvisor Sites</h3>
+                <p>Book tours and attraction tickets on viator</p>
+            </div>
+        </div>
+        <div class="footer__two">
+            <i class="fa-brands fa-facebook" style="color: rgb(37, 84, 47);"></i>
+            <i class="fa-brands fa-pinterest" style="color: rgb(37, 84, 47);"></i>
+            <i class="fa-brands fa-instagram" style="color: rgb(37, 84, 47);"></i>
+            <i class="fa-brands fa-x-twitter" style="color: rgb(37, 84, 47);"></i>
+            <i class="fa-brands fa-youtube" style="color: rgb(37, 84, 47);"></i>
+            <i class="fa-brands fa-tiktok" style="color: rgb(37, 84, 47);"></i>
+        </div>
+        <div class="footer__three">
+            <p> <img src="./img/logo.svg">© 2026 Tripadvisor LLC All rights reserved.</p>
+            <h3>
+                Terms of Use
+                Privacy and Cookies Statement
+
+                Cookie consent
+                How the site works
+                Contact us
+                Accessibility Statement</h3>
+                <p>This is the version of our website addressed to speakers of English in India. If you are a resident of another country or region, please select the appropriate version of Tripadvisor for your country or region in the drop down menu</p>
+        </div>
+    </div>
+</body>
+
+</html>
